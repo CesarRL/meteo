@@ -1,0 +1,1 @@
+weather,location=Fuenterrebollo\ S.\ P.\,\ 40330\ Fuenterrebollo\,\ SEGOVIA\,\ ES temperatura=8.7,humedad=93,presion=1004.4,lluvia=0.8,altimeter=1003.5,pressure=897.4 1797681120000000000
