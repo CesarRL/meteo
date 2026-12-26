@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<rss version="2.0" 
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" >
+
+
+
+  <channel>
+    <title>Condiciones clim&#225;ticas : Fuenterrebollo S. P., 40330 Fuenterrebollo, SEGOVIA, ES</title>
+    <link></link>
+    <description>Condiciones actuales y sumarios diarios, mensuales y anuales</description>
+    <language>"es"</language>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 CET</pubDate>
+
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 CET</lastBuildDate>
+    <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <generator>weewx 4.9.1</generator>
+    <ttl>1.0 minuto</ttl>
+
+    <item>
+      <title>Condiciones clim&#225;ticas al 12/27/26 00:00:00</title>
+      <link></link>
+      <description>
+        Temperatura en el exterior: 0.3&#176;C;
+        Temperatura en el interior: 21.9&#176;C;
+        Bar&#243;metro: 1031.8 mbar;
+        Viento: 0 mph de    N/A;
+        Lluvia: 0.0 mm;
+        Promedio de lluvia: 0.0 mm/h;
+        Factor de sensaci&#243;n t&#233;rmica: 0.3&#176;C;
+        &#205;ndice de calor: 0.3&#176;C;
+        Punto de roc&#237;o: -0.7&#176;C;
+        Humedad: 94%;
+        Humedad en el interior: 47%;
+      </description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Tiempo: 12/27/26 00:00:00<br/>
+        Temperatura en el exterior: 0.3&#176;C<br/>
+        Temperatura en el interior: 21.9&#176;C<br/>
+        Bar&#243;metro: 1031.8 mbar<br/>
+        Viento: 0 mph de    N/A;
+        Lluvia: 0.0 mm<br/>
+        Promedio de lluvia: 0.0 mm/h<br/>
+        Factor de sensaci&#243;n t&#233;rmica: 0.3&#176;C<br/>
+        &#205;ndice de calor: 0.3&#176;C<br/>
+        Punto de roc&#237;o: -0.7&#176;C<br/>
+        Humedad: 94%<br/>
+        Humedad en el interior: 47%<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Resumen diario del tiempo al 12/27/26 00:00:00</title>
+      <link></link>
+      <description>
+        Min Temperatura en el exterior: -0.5&#176;C at 04:31:57;
+        Max Temperatura en el exterior: 17.5&#176;C at 16:37:49;
+        Min Temperatura en el interior: 17.3&#176;C at 11:39:57;
+        Max Temperatura en el interior: 22.5&#176;C at 22:43:41;
+        Min Bar&#243;metro: 1031.1 mbar at 20:18:37;
+        Max Bar&#243;metro: 1034.2 mbar at 11:42:05;
+        Max Viento: 3 mph de 119&#176; at 00:14:30;
+        Lluvia: 0.0 mm;
+        Max Promedio de lluvia: 0.0 mm/h;
+        Min Factor de sensaci&#243;n t&#233;rmica: -0.5&#176;C at 04:31:57;
+        Max Factor de sensaci&#243;n t&#233;rmica: 17.5&#176;C at 16:37:49;
+        Min &#205;ndice de calor: -0.5&#176;C at 04:31:57;
+        Max &#205;ndice de calor: 16.2&#176;C at 16:37:49;
+        Min Punto de roc&#237;o: -2.2&#176;C at 08:49:17;
+        Max Punto de roc&#237;o: 4.7&#176;C at 17:05:33;
+        Min Humedad: 36% at 16:33:33;
+        Max Humedad: 96% at 22:58:37;
+        Min Humedad en el interior: 45% at 13:14:53;
+        Max Humedad en el interior: 48% at 08:38:37;
+      </description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Resumen diario del tiempo al 26 Dec 2026<br/>
+        Min Temperatura en el exterior: -0.5&#176;C at 04:31:57<br/>
+        Max Temperatura en el exterior: 17.5&#176;C at 16:37:49<br/>
+        Min Temperatura en el interior: 17.3&#176;C at 11:39:57<br/>
+        Max Temperatura en el interior: 22.5&#176;C at 22:43:41<br/>
+        Min Bar&#243;metro: 1031.1 mbar at 20:18:37<br/>
+        Max Bar&#243;metro: 1034.2 mbar at 11:42:05<br/>
+        Max Viento: 3 mph de 119&#176; at 00:14:30<br/>
+        Lluvia: 0.0 mm<br/>
+        Max Promedio de lluvia: 0.0 mm/h<br/>
+        Min Factor de sensaci&#243;n t&#233;rmica: -0.5&#176;C at 04:31:57<br/>
+        Max Factor de sensaci&#243;n t&#233;rmica: 17.5&#176;C at 16:37:49<br/>
+        Min &#205;ndice de calor: -0.5&#176;C at 04:31:57<br/>
+        Max &#205;ndice de calor: 16.2&#176;C at 16:37:49<br/>
+        Min Punto de roc&#237;o: -2.2&#176;C at 08:49:17<br/>
+        Max Punto de roc&#237;o: 4.7&#176;C at 17:05:33<br/>
+        Min Humedad: 36% at 16:33:33<br/>
+        Max Humedad: 96% at 22:58:37<br/>
+        Min Humedad en el interior: 45% at 13:14:53<br/>
+        Max Humedad en el interior: 48% at 08:38:37<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Resumen mensual del tiempo al 12/27/26 00:00:00</title>
+      <link></link>
+      <description>
+        Min Temperatura en el exterior: -3.7&#176;C at 12/02/26 08:46:08;
+        Max Temperatura en el exterior: 17.5&#176;C at 12/26/26 16:37:49;
+        Min Temperatura en el interior: 17.3&#176;C at 12/26/26 11:39:57;
+        Max Temperatura en el interior: 22.9&#176;C at 12/01/26 18:41:44;
+        Min Bar&#243;metro: 1003.5 mbar at 12/19/26 12:36:59;
+        Max Bar&#243;metro: 1034.2 mbar at 12/08/26 10:28:59;
+        Max Viento: 27 mph de 54&#176; at 12/19/26 12:45:31;
+        Lluvia: 27.3 mm;
+        Max Promedio de lluvia: 7.2 mm/h;
+        Min Factor de sensaci&#243;n t&#233;rmica: -5.0&#176;C at 12/09/26 11:15:31;
+        Max Factor de sensaci&#243;n t&#233;rmica: 17.5&#176;C at 12/26/26 16:37:49;
+        Min &#205;ndice de calor: -3.7&#176;C at 12/02/26 08:46:08;
+        Max &#205;ndice de calor: 16.2&#176;C at 12/26/26 16:37:49;
+        Min Punto de roc&#237;o: -4.4&#176;C at 12/09/26 09:22:19;
+        Max Punto de roc&#237;o: 9.5&#176;C at 12/19/26 12:46:35;
+        Min Humedad: 36% at 12/26/26 16:33:33;
+        Max Humedad: 99% at 12/01/26 01:53:05;
+        Min Humedad en el interior: 40% at 12/22/26 11:28:24;
+        Max Humedad en el interior: 52% at 12/01/26 01:01:53;
+      </description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Resumen mensual del tiempo al 01 Dec 2026<br/>
+        Min Temperatura en el exterior: -3.7&#176;C at 12/02/26 08:46:08<br/>
+        Max Temperatura en el exterior: 17.5&#176;C at 12/26/26 16:37:49<br/>
+        Min Temperatura en el interior: 17.3&#176;C at 12/26/26 11:39:57<br/>
+        Max Temperatura en el interior: 22.9&#176;C at 12/01/26 18:41:44<br/>
+        Min Bar&#243;metro: 1003.5 mbar at 12/19/26 12:36:59<br/>
+        Max Bar&#243;metro: 1034.2 mbar at 12/08/26 10:28:59<br/>
+        Max Viento: 27 mph de 54&#176; at 12/19/26 12:45:31<br/>
+        Lluvia: 27.3 mm<br/>
+        Max Promedio de lluvia: 7.2 mm/h<br/>
+        Min Factor de sensaci&#243;n t&#233;rmica: -5.0&#176;C at 12/09/26 11:15:31<br/>
+        Max Factor de sensaci&#243;n t&#233;rmica: 17.5&#176;C at 12/26/26 16:37:49<br/>
+        Min &#205;ndice de calor: -3.7&#176;C at 12/02/26 08:46:08<br/>
+        Max &#205;ndice de calor: 16.2&#176;C at 12/26/26 16:37:49<br/>
+        Min Punto de roc&#237;o: -4.4&#176;C at 12/09/26 09:22:19<br/>
+        Max Punto de roc&#237;o: 9.5&#176;C at 12/19/26 12:46:35<br/>
+        Min Humedad: 36% at 12/26/26 16:33:33<br/>
+        Max Humedad: 99% at 12/01/26 01:53:05<br/>
+        Min Humedad en el interior: 40% at 12/22/26 11:28:24<br/>
+        Max Humedad en el interior: 52% at 12/01/26 01:01:53<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Resumen anual del clima al 12/27/26 00:00:00</title>
+      <link></link>
+      <description>
+        Min Temperatura en el exterior: -6.3&#176;C at 01/06/26 01:36:23;
+        Max Temperatura en el exterior: 37.8&#176;C at 08/13/26 16:54:43;
+        Min Temperatura en el interior: 15.7&#176;C at 01/06/26 10:53:59;
+        Max Temperatura en el interior: 28.6&#176;C at 06/24/26 20:29:15;
+        Min Bar&#243;metro: 988.5 mbar at 02/05/26 09:42:17;
+        Max Bar&#243;metro: 1034.2 mbar at 12/08/26 10:28:59;
+        Max Viento: 38 mph de 290&#176; at 01/25/26 12:20:25;
+        Lluvia: 500.0 mm;
+        Max Promedio de lluvia: 62.0 mm/h;
+        Min Factor de sensaci&#243;n t&#233;rmica: -9.2&#176;C at 01/07/26 04:56:39;
+        Max Factor de sensaci&#243;n t&#233;rmica: 37.8&#176;C at 08/13/26 16:54:43;
+        Min &#205;ndice de calor: -6.3&#176;C at 01/06/26 01:36:23;
+        Max &#205;ndice de calor: 36.2&#176;C at 08/13/26 16:54:43;
+        Min Punto de roc&#237;o: -7.5&#176;C at 01/06/26 01:26:47;
+        Max Punto de roc&#237;o: 18.7&#176;C at 06/19/26 14:13:33;
+        Min Humedad: 11% at 09/03/26 16:25:23;
+        Max Humedad: 99% at 01/04/26 06:06:41;
+        Min Humedad en el interior: 28% at 07/20/26 00:34:38;
+        Max Humedad en el interior: 63% at 04/27/26 10:25:22;
+      </description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Resumen anual del clima al 01 Jan 2026<br/>
+        Min Temperatura en el exterior: -6.3&#176;C at 01/06/26 01:36:23<br/>
+        Max Temperatura en el exterior: 37.8&#176;C at 08/13/26 16:54:43<br/>
+        Min Temperatura en el interior: 15.7&#176;C at 01/06/26 10:53:59<br/>
+        Max Temperatura en el interior: 28.6&#176;C at 06/24/26 20:29:15<br/>
+        Min Bar&#243;metro: 988.5 mbar at 02/05/26 09:42:17<br/>
+        Max Bar&#243;metro: 1034.2 mbar at 12/08/26 10:28:59<br/>
+        Max Viento: 38 mph de 290&#176; at 01/25/26 12:20:25<br/>
+        Lluvia: 500.0 mm<br/>
+        Max Promedio de lluvia: 62.0 mm/h<br/>
+        Min Factor de sensaci&#243;n t&#233;rmica: -9.2&#176;C at 01/07/26 04:56:39<br/>
+        Max Factor de sensaci&#243;n t&#233;rmica: 37.8&#176;C at 08/13/26 16:54:43<br/>
+        Min &#205;ndice de calor: -6.3&#176;C at 01/06/26 01:36:23<br/>
+        Max &#205;ndice de calor: 36.2&#176;C at 08/13/26 16:54:43<br/>
+        Min Punto de roc&#237;o: -7.5&#176;C at 01/06/26 01:26:47<br/>
+        Max Punto de roc&#237;o: 18.7&#176;C at 06/19/26 14:13:33<br/>
+        Min Humedad: 11% at 09/03/26 16:25:23<br/>
+        Max Humedad: 99% at 01/04/26 06:06:41<br/>
+        Min Humedad en el interior: 28% at 07/20/26 00:34:38<br/>
+        Max Humedad en el interior: 63% at 04/27/26 10:25:22<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+
+  </channel>
+</rss>
